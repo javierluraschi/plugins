@@ -1,0 +1,31 @@
+{
+  "name": "cloudish",
+  "displayName": "Cloudish",
+  "version": "0.1.14",
+  "description": "Deploy an app to Cloudish and get back an unlisted, unguessable share link. Cloudish builds the container server-side from a Dockerfile or source folder, so no local Docker is needed, then runs it with an optional persistent volume and reports the URL and logs.",
+  "author": {
+    "name": "Hal9"
+  },
+  "homepage": "https://cloudish.ai/",
+  "repository": "https://github.com/cloudishai/skills",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "cloudish",
+    "deploy",
+    "deployment",
+    "hosting",
+    "docker",
+    "containers",
+    "hal9"
+  ],
+  "category": "integrations",
+  "tags": [
+    "cloudish",
+    "deployment",
+    "hosting",
+    "docker",
+    "containers"
+  ],
+  "skills": "./skills/"
+}

@@ -3147,6 +3147,11 @@
       "name": "employment-fyi",
       "source": "third_party/employment-fyi",
       "description": "Free US work rules for layoffs, visas, background checks, job ads and contracts, each with its official source and checked date, as information, not legal advice."
+    },
+    {
+      "name": "cloudish",
+      "source": "third_party/cloudish",
+      "description": "Deploy an app to Cloudish and get back an unlisted, unguessable share link. Cloudish builds the container server-side from a Dockerfile or source folder, so no local Docker is needed, then runs it with an optional persistent volume and reports the URL and logs."
     }
   ]
 }
